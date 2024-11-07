@@ -1,3 +1,4 @@
+/*assets siden*/
 img {
   max-width: 100%;
 }
@@ -8,7 +9,152 @@ img {
 .poeng {
   background-color: blue;
 }
-#gamebackground {
+/*spill siden*/
+#screen {
+  width: 100%;
+  aspect-ratio: 16/9;
+  position: relative;
+}
+#game {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+#game_background {
   background-image: url(../assets/background.svg);
   background-size: cover;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+#game_elements {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+#alien1_container {
+  width: 20%;
+  aspect-ratio: 16/9;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+
+#alien1_sprite {
+  width: 100%;
+  height: 100%;
+  background-image: url(../assets/alien_1.svg);
+  background-size: cover;
+}
+#alien2_container {
+  width: 20%;
+  aspect-ratio: 16/9;
+  position: absolute;
+  top: 70%;
+  left: 30%;
+}
+
+#alien2_sprite {
+  width: 100%;
+  height: 100%;
+  background-image: url(../assets/alien_2.svg);
+  background-size: cover;
+}
+#alien3_container {
+  width: 20%;
+  aspect-ratio: 16/9;
+  position: absolute;
+  top: 10%;
+  left: 30%;
+}
+
+#alien3_sprite {
+  width: 100%;
+  height: 100%;
+  background-image: url(../assets/alien_3.svg);
+  background-size: cover;
+}
+
+#potato1_container {
+  width: 15%;
+  aspect-ratio: 16/9;
+  position: absolute;
+  top: 30%;
+  left: 65%;
+}
+#potato1_sprite {
+  width: 100%;
+  height: 100%;
+  background-image: url(../assets/potet_1.svg);
+  background-size: cover;
+}
+#potato2_container {
+  width: 15%;
+  aspect-ratio: 16/9;
+  position: absolute;
+  top: 40%;
+  left: 25%;
+}
+#potato2_sprite {
+  width: 100%;
+  height: 100%;
+  background-image: url(../assets/potet_2.svg);
+  background-size: cover;
+}
+#potato3_container {
+  width: 15%;
+  aspect-ratio: 16/9;
+  position: absolute;
+  top: 70%;
+  left: 60%;
+}
+#potato3_sprite {
+  width: 100%;
+  height: 100%;
+  background-image: url(../assets/potet_3.svg);
+  background-size: cover;
+}
+#mellomgrunn {
+  background-image: url(../assets/screenboard.svg);
+  background-size: cover;
+  width: 40%;
+  height: 40%;
+  position: absolute;
+  pointer-events: none;
+  top: 60%;
+  left: -5%;
+}
+#game_ui {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  pointer-events: none;
+  top: 0;
+  left: 0;
+}
+/*funker ikkke, vet ikke hvorfor*/
+#score_board_container {
+  width: 100%;
+  aspect-ratio: 16/9;
+  position: absolute;
+  top: 5%;
+  left: 50%;
+}
+#score_board_sprite {
+  background-image: url(../assets/poeng.svg);
+  background-size: cover;
+}
+
+#start {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+  background-image: url(../assets/start_background.svg);
 }
