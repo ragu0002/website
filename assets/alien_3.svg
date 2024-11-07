@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-3 {
+        fill: #231f20;
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-5 {
+        fill: #fff;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="851.44" y1="1026.38" x2="851.44" y2="534.62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#188238"/>
+      <stop offset=".62" stop-color="#00521c"/>
+      <stop offset="1" stop-color="#004412"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="1144.21" y1="1057.54" x2="1144.21" y2="503.46" gradientUnits="userSpaceOnUse">
+      <stop offset=".02" stop-color="#188238"/>
+      <stop offset=".62" stop-color="#00521c"/>
+      <stop offset="1" stop-color="#004412"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="949.16" y1="28.08" x2="949.16" y2="619.69" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#79b341"/>
+      <stop offset=".03" stop-color="#66af42"/>
+      <stop offset=".09" stop-color="#4cab45"/>
+      <stop offset=".15" stop-color="#39a747"/>
+      <stop offset=".21" stop-color="#2da548"/>
+      <stop offset=".28" stop-color="#2aa549"/>
+      <stop offset=".67" stop-color="#188238"/>
+      <stop offset=".89" stop-color="#00521c"/>
+      <stop offset="1" stop-color="#004412"/>
+    </linearGradient>
+  </defs>
+  <path class="cls-4" d="M767.21,535.91s92.49,289.91,56.15,337.89c-36.33,47.98-115.61,71.11-115.61,71.11l124.07,13.21,31.18,68.26,36.33-81.47,95.79,6.61-95.79-77.71s-39.64-226.18,33.03-288.94-165.16-48.95-165.16-48.95Z"/>
+  <path class="cls-2" d="M1043.47,595.09s89.19,247.74,46.24,307.2l-42.94,59.46h69.37l46.24,95.79v-109l82.58,16.52-82.58-94.23s-49.55-308.87,3.3-356.71c52.85-47.84-122.22,80.98-122.22,80.98Z"/>
+  <circle class="cls-1" cx="949.16" cy="323.89" r="295.8"/>
+  <circle class="cls-5" cx="949.16" cy="250.58" r="144.06"/>
+  <ellipse class="cls-3" cx="949.16" cy="250.58" rx="51.87" ry="168.68"/>
+  <ellipse class="cls-5" cx="976.5" cy="250.58" rx="7.65" ry="58.03"/>
+</svg>
