@@ -3,6 +3,7 @@ window.addEventListener("load", sidenVises);
 function sidenVises() {
   console.log("siden vises");
   startSpil();
+  //skjul de andre skjermene
 }
 
 function startSpil() {
@@ -11,6 +12,10 @@ function startSpil() {
   document.querySelector("#potato1_sprite").addEventListener("mousedown", clickPotato);
   document.querySelector("#alien1_container").classList.add("falling");
   document.querySelector("#alien1_sprite").addEventListener("mousedown", clickAlien);
+  //skjul de andre skjermene
+  //nullstill points og liv
+  //start timer animasjon
+  //random posisjon og random delay
 }
 // Get the first element by ID
 var element2 = document.getElementById("alien1_container");
