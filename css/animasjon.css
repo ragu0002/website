@@ -121,7 +121,7 @@ img {
   background-image: url(../assets/potet_3.svg);
   background-size: cover;
 }
-  */
+*/
 #mellomgrunn {
   background-image: url(../assets/screenboard.svg);
   background-size: cover;
@@ -194,7 +194,7 @@ img {
 }
 .fade_out {
   animation-name: fade_out_kf;
-  animation-duration: 5s;
+  animation-duration: 2s;
   animation-iteration-count: 1;
 }
 @keyframes fade_out_kf {
