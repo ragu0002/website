@@ -16,8 +16,9 @@ img {
 /*spill -siden*/
 #screen {
   width: 100%;
-  aspect-ratio: 16/9;
+  aspect-ratio: 1920/1080;
   position: relative;
+  overflow: hidden;
 }
 #game {
   height: 100%;
@@ -207,25 +208,32 @@ img {
 @keyframes zoom_out_kf {
   from {
     translate: 0;
-    scale: 150%;
+    scale: 250%;
   }
   to {
     translate: 0;
     scale: 0;
+    rotate: 400deg;
   }
 }
 .fade_out {
   animation-name: fade_out_kf;
   animation-duration: 2s;
   animation-iteration-count: 1;
+  animation-fill-mode: forwards;
 }
 @keyframes fade_out_kf {
   from {
     translate: 0;
-    opacity: 100%;
+    scale: 150%;
+    rotate: 120deg;
   }
   to {
     translate: 0;
-    opacity: 0;
+    scale: 0;
+    rotate: -90%;
   }
+}
+.frys {
+  animation-play-state: paused;
 }
