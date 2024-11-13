@@ -1,68 +1,89 @@
 window.addEventListener("load", sidenVises);
 
+let points;
+let life;
+
+const potatoElement = document.querySelector("#potato1_container");
+const alienElement = document.querySelector("#alien1_container");
+
 function sidenVises() {
   console.log("siden vises");
   startSpil();
   //skjul de andre skjermene
 }
-let points;
-let liv;
+
 function startSpil() {
   console.log("start spil");
-  document.querySelector("#potato1_container").classList.add("falling");
+  potatoElement.classList.add("falling");
   document.querySelector("#potato1_sprite").addEventListener("mousedown", clickPotato);
-  document.querySelector("#alien1_container").classList.add("falling");
+  alienElement.classList.add("falling");
   document.querySelector("#alien1_sprite").addEventListener("mousedown", clickAlien);
+  potatoElement.classList.add("pos1");
+  alienElement.classList.add("pos2");
   //skjul de andre skjermene
-  //nullstill points og liv
+  //nullstill points og life
 
   points = 0;
-  points++;
-  document.querySelector("#score_board_sprite").textContent = points;
-  liv = 3;
-  liv--;
-  document.querySelector("#liv").textContent = liv;
+  console.log(points);
+  document.querySelector("#score_board_sprite").innerHTML = points;
+  life = 3;
+
+  console.log(life);
+  document.querySelector("#life_board_sprite").innerHTML = life;
   //start timer animasjon
   //random posisjon og random delay
+  potatoElement.classList.add;
 }
 
 function clickPotato() {
   console.log("click potato");
+  document.querySelector("#potato1_sprite").removeEventListener("mousedown", clickPotato);
   document.querySelector("#potato1_sprite").classList.add("fade_out");
-  document.querySelector("#potato1_container").classList.add("frys");
+  potatoElement.classList.add("frys");
   document.querySelector("#potato1_sprite").addEventListener("animationend", potatoReset);
   //få 1 poeng
+  points++;
+  document.querySelector("#score_board_sprite").innerHTML = points;
   //avspill lyd
 }
 
 function potatoReset() {
   console.log("potato reset");
   document.querySelector("#potato1_sprite").classList = "";
-  document.querySelector("#potato1_container").classList = "";
+  potatoElement.classList = "";
 
-  document.querySelector("#potato1_sprite").removeEventListener("mousedown", potatoReset);
   document.querySelector("#potato1_sprite").offsetLeft;
-  document.querySelector("#potato1_container").offsetLeft;
-  document.querySelector("#potato1_container").classList.add("falling");
+  potatoElement.offsetLeft;
+  potatoElement.classList.add("falling");
+  potatoElement.classList.add("pos3");
+  document.querySelector("#potato1_sprite").addEventListener("mousedown", clickPotato);
 }
 
 function clickAlien() {
   console.log("click alien");
-  document.querySelector("#alien1_container").classList.add("frys");
+  document.querySelector("#alien1_sprite").removeEventListener("mousedown", clickAlien);
+  alienElement.classList.add("frys");
   document.querySelector("#alien1_sprite").classList.add("zoom_out");
   document.querySelector("#alien1_sprite").addEventListener("animationend", alienReset);
-  //få 1 poeng
+
+  //mist 1 life
+  life--;
+  console.log("Lives remaining: ", life);
+  document.querySelector("#life_board_sprite").innerHTML = life;
+
   //avspill lyd
 }
 
 function alienReset() {
   console.log("alien reset");
   document.querySelector("#alien1_sprite").classList = "";
-  document.querySelector("#alien1_container").classList = "";
-  document.querySelector("#alien1_sprite").removeEventListener("mousedown", alienReset);
+  alienElement.classList = "";
+
   document.querySelector("#alien1_sprite").offsetLeft;
-  document.querySelector("#alien1_container").offsetLeft;
-  document.querySelector("#alien1_container").classList.add("falling");
+  alienElement.offsetLeft;
+  alienElement.classList.add("falling");
+  alienElement.classList.add("pos6");
+  document.querySelector("#alien1_sprite").addEventListener("mousedown", clickAlien);
 }
 
 function stopSpillet() {
