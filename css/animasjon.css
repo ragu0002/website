@@ -45,7 +45,7 @@ img {
   width: 20%;
   aspect-ratio: 16/9;
   position: absolute;
-  top: -1%;
+  top: -25%;
 }
 
 #alien1_sprite {
@@ -88,7 +88,7 @@ img {
   width: 20%;
   aspect-ratio: 16/9;
   position: absolute;
-  top: -1%;
+  top: -25%;
 }
 
 #potato1_sprite {
@@ -169,7 +169,7 @@ img {
   aspect-ratio: 16/9;
   position: absolute;
   top: 75%;
-  left: 10%;
+  left: 15%;
   /*background-image: url(../assets/lives.svg);
   background-size: cover;*/
   background-repeat: no-repeat;
@@ -258,6 +258,36 @@ img {
     rotate: -90%;
   }
 }
+#time_board {
+  width: 2%;
+  position: absolute;
+  bottom: 11%;
+  left: 8%;
+  aspect-ratio: 1/5;
+  border: solid;
+  color: white;
+}
+#time_sprite {
+  width: 100%;
+  height: 100%;
+  transform-origin: bottom;
+}
+
+.tid {
+  animation-name: tid_kf;
+  animation-duration: 30s;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+@keyframes tid_kf {
+  from {
+    background-color: rgb(255, 255, 255);
+  }
+  to {
+    background-color: rgb(255, 255, 255);
+    scale: 1 0;
+  }
+}
 .frys {
   animation-play-state: paused;
 }
@@ -294,4 +324,13 @@ img {
 
 .delay4 {
   animation-delay: 0.9s;
+}
+.speed1 {
+  animation-duration: 3s;
+}
+.speed2 {
+  animation-duration: 4s;
+}
+.speed3 {
+  animation-duration: 5s;
 }

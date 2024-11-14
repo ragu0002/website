@@ -6,7 +6,6 @@ let life;
 function myRand(max) {
   return Math.floor(Math.random() * max) + 1;
 }
-
 const potatoElement = document.querySelector("#potato1_container");
 const alienElement = document.querySelector("#alien1_container");
 
@@ -34,8 +33,8 @@ function startSpil() {
   document.querySelector("#life_board_sprite").innerHTML = life;
   //start timer animasjon
   //random posisjon og random delay
-  potatoElement.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4));
-  alienElement.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4));
+  potatoElement.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
+  alienElement.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
 }
 
 function clickPotato() {
@@ -58,7 +57,7 @@ function potatoReset() {
   document.querySelector("#potato1_sprite").offsetLeft;
   potatoElement.offsetLeft;
   potatoElement.classList.add("falling");
-  potatoElement.classList.add("pos" + myRand(6));
+  potatoElement.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
 
   document.querySelector("#potato1_sprite").addEventListener("mousedown", clickPotato);
 }
@@ -86,7 +85,7 @@ function alienReset() {
   document.querySelector("#alien1_sprite").offsetLeft;
   alienElement.offsetLeft;
   alienElement.classList.add("falling");
-  alienElement.classList.add("pos" + myRand(6));
+  alienElement.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
   document.querySelector("#alien1_sprite").addEventListener("mousedown", clickAlien);
 }
 
