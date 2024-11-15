@@ -150,8 +150,8 @@ img {
   width: 100%;
   aspect-ratio: 16/9;
   position: absolute;
-  top: 75%;
-  left: 20%;
+  top: 80%;
+  left: 18%;
   /* background-image: url(../assets/poeng.svg);
   background-size: cover;*/
   background-repeat: no-repeat;
@@ -168,10 +168,8 @@ img {
   width: 20%;
   aspect-ratio: 16/9;
   position: absolute;
-  top: 75%;
-  left: 15%;
-  /*background-image: url(../assets/lives.svg);
-  background-size: cover;*/
+  top: 4%;
+  left: 92%;
   background-repeat: no-repeat;
 }
 #life_board_sprite {
@@ -258,7 +256,7 @@ img {
     rotate: -90%;
   }
 }
-#time_board {
+#time_container {
   width: 2%;
   position: absolute;
   bottom: 11%;
@@ -287,6 +285,28 @@ img {
     background-color: rgb(255, 255, 255);
     scale: 1 0;
   }
+}
+#heart0 {
+  width: 40%;
+  aspect-ratio: 16/9;
+  background-image: url(../assets/life.svg);
+  background-size: cover;
+}
+#heart1 {
+  width: 40%;
+  aspect-ratio: 16/9;
+  background-image: url(../assets/life.svg);
+  background-size: cover;
+}
+#heart2 {
+  width: 40%;
+  aspect-ratio: 16/9;
+  background-image: url(../assets/life.svg);
+  background-size: cover;
+}
+
+.hide {
+  opacity: 0;
 }
 .frys {
   animation-play-state: paused;
