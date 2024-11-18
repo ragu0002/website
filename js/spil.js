@@ -7,7 +7,11 @@ function myRand(max) {
   return Math.floor(Math.random() * max) + 1;
 }
 const potatoElement = document.querySelector("#potato1_container");
+const potato2Element = document.querySelector("#potato2_container");
+const potato3Element = document.querySelector("#potato3_container");
 const alienElement = document.querySelector("#alien1_container");
+const alien2Element = document.querySelector("#alien2_container");
+const alien3Element = document.querySelector("#alien3_container");
 
 function sidenVises() {
   console.log("siden vises");
@@ -16,11 +20,19 @@ function sidenVises() {
 }
 
 function startSpil() {
-  console.log("start spil");
+  console.log("start spil", this);
   potatoElement.classList.add("falling");
-  potatoElement.firstElementChild.addEventListener("mousedown", clickPotato);
+  potato2Element.classList.add("falling");
+  potato3Element.classList.add("falling");
+  potatoElement.addEventListener("mousedown", clickPotato);
+  potato2Element.addEventListener("mousedown", clickPotato);
+  potato3Element.addEventListener("mousedown", clickPotato);
   alienElement.classList.add("falling");
-  alienElement.firstElementChild.addEventListener("mousedown", clickAlien);
+  alien2Element.classList.add("falling");
+  alien3Element.classList.add("falling");
+  alienElement.addEventListener("mousedown", clickAlien);
+  alien2Element.addEventListener("mousedown", clickAlien);
+  alien3Element.addEventListener("mousedown", clickAlien);
   //skjul de andre skjermene
   //nullstill points og life
 
@@ -40,15 +52,20 @@ function startSpil() {
   document.querySelector("#time_container").addEventListener("animationend", stopSpillet);
   //random posisjon og random delay
   potatoElement.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
+  potato2Element.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
+  potato3Element.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
   alienElement.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
+  alien2Element.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
+  alien3Element.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
 }
 
 function clickPotato() {
-  console.log("click potato");
-  potatoElement.firstElementChild.removeEventListener("mousedown", clickPotato);
-  potatoElement.firstElementChild.classList.add("fade_out");
-  potatoElement.classList.add("frys");
-  potatoElement.firstElementChild.addEventListener("animationend", potatoReset);
+  console.log("click potato", this);
+
+  this.removeEventListener("mousedown", clickPotato);
+  this.firstElementChild.classList.add("fade_out");
+  this.classList.add("frys");
+  this.addEventListener("animationend", potatoReset);
   //få 1 poeng
   points++;
   document.querySelector("#score_board_sprite").innerHTML = points;
@@ -59,24 +76,24 @@ function clickPotato() {
 }
 
 function potatoReset() {
-  console.log("potato reset");
-  potatoElement.firstElementChild.classList = "";
-  potatoElement.classList = "";
+  console.log("potato reset", this);
+  this.firstElementChild.classList = "";
+  this.classList = "";
 
-  potatoElement.firstElementChild.offsetLeft;
-  potatoElement.offsetLeft;
-  potatoElement.classList.add("falling");
-  potatoElement.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
+  this.firstElementChild.offsetLeft;
+  this.offsetLeft;
+  this.classList.add("falling");
+  this.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
 
-  document.querySelector("#potato1_sprite").addEventListener("mousedown", clickPotato);
+  this.addEventListener("mousedown", clickPotato);
 }
 
 function clickAlien() {
-  console.log("click alien");
-  alienElement.firstElementChild.removeEventListener("mousedown", clickAlien);
-  alienElement.classList.add("frys");
-  alienElement.firstElementChild.classList.add("zoom_out");
-  alienElement.firstElementChild.addEventListener("animationend", alienReset);
+  console.log("click alien", this);
+  this.removeEventListener("mousedown", clickAlien);
+  this.classList.add("frys");
+  this.firstElementChild.classList.add("zoom_out");
+  this.addEventListener("animationend", alienReset);
 
   //mist 1 life
   life--;
@@ -92,15 +109,16 @@ function clickAlien() {
 //avspill lyd
 
 function alienReset() {
-  console.log("alien reset");
-  alienElement.firstElementChild.classList = "";
-  alienElement.classList = "";
+  console.log("alien reset", this);
+  this.firstElementChild.classList = "";
+  this.classList = "";
 
-  alienElement.firstElementChild.offsetLeft;
-  alienElement.offsetLeft;
-  alienElement.classList.add("falling");
-  alienElement.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
-  alienElement.firstElementChild.addEventListener("mousedown", clickAlien);
+  this.firstElementChild.offsetLeft;
+  this.offsetLeft;
+
+  this.classList.add("falling");
+  this.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
+  this.addEventListener("mousedown", clickAlien);
 }
 
 function stopSpillet() {
@@ -109,14 +127,28 @@ function stopSpillet() {
   document.querySelector("#time_sprite").classList.remove("tid");
   //fjern alle eventsListners
   potatoElement.firstElementChild.classList = "";
+  potato2Element.firstElementChild.classList = "";
+  potato3Element.firstElementChild.classList = "";
   potatoElement.classList = "";
+  potato2Element.classList = "";
+  potato3Element.classList = "";
 
   potatoElement.firstElementChild.offsetLeft;
+  potato2Element.firstElementChild.offsetLeft;
+  potato3Element.firstElementChild.offsetLeft;
   alienElement.firstElementChild.classList = "";
+  alien2Element.firstElementChild.classList = "";
+  alien3Element.firstElementChild.classList = "";
   alienElement.classList = "";
+  alien2Element.classList = "";
+  alien3Element.classList = "";
 
   alienElement.firstElementChild.offsetLeft;
+  alien2Element.firstElementChild.offsetLeft;
+  alien3Element.firstElementChild.offsetLeft;
   alienElement.offsetLeft;
+  alien2Element.offsetLeft;
+  alien3Element.offsetLeft;
   if (life <= 0) {
     gameOver();
     console.log("du har tapt");
