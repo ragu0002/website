@@ -7,40 +7,45 @@
   </head>
   <body>
     <header>
-      <ul>
+      <div id="logo"></div>
+      <ul class="menu">
         <li><a href="index.html">Forside</a></li>
         <li><a href="spil.html">Spil</a></li>
         <li><a href="assets.html">Assets</a></li>
         <li><a href="grafik.html">Grafik</a></li>
         <li><a href="teknik.html">Teknik</a></li>
         <link rel="stylesheet" href="css/animasjon.css" />
+        <link rel="stylesheet" href="css/generell.css" />
       </ul>
     </header>
     <h1>Asset liste</h1>
-    <h2>skjermer:</h2>
 
     <article>
       <div class="grid_1-1">
         <div class="startskjerm">
-          <h2>startskjerm</h2>
+          <h2>Startskjerm:</h2>
           <img src="assets/start_background.svg" alt="starterbackground" />
         </div>
         <div class="bakgrunn">
-          <h2>bakgrunn</h2>
-          <img src="assets/background.svg" alt="background" />
+          <h2>Bakgrunn:</h2>
+          <img id="bilde" src="assets/background.svg" alt="background" />
         </div>
         <div class="game_over">
-          <h2>game over</h2>
+          <h2>Game over:</h2>
           <img src="assets/game_over.svg" alt="game over" />
         </div>
         <div class="level_compete">
-          <h2>level compete</h2>
-          <img src="assets/level_complete.svg" alt="level complete" />
+          <h2>Level compete:</h2>
+          <img id="bilde" src="assets/level_complete.svg" alt="level complete" />
         </div>
       </div>
     </article>
+    <h2>Skjerm:</h2>
+    <article>
+      <img src="assets/screenboard.svg" alt="screenboard" class="screenboard" />
+    </article>
 
-    <h3>Gode ting</h3>
+    <h3>Gode ting:</h3>
     <article>
       <div class="grid_1-1-1">
         <img src="assets/potet_1.svg" alt="Potet 1" />
@@ -49,7 +54,7 @@
       </div>
     </article>
 
-    <h3>Onde ting</h3>
+    <h3>Onde ting:</h3>
     <article>
       <div class="grid_1-1-1">
         <img src="assets/alien_1.svg" alt="alien 1" />
@@ -57,14 +62,10 @@
         <img src="assets/alien_3.svg" alt="alien 3" />
       </div>
     </article>
-    <h2>Skjerm</h2>
-    <article>
-      <img src="assets/screenboard.svg" alt="screenboard" />
-    </article>
 
-    <h4>Poeng</h4>
+    <h4>Liv:</h4>
     <article>
-      <img src="assets/poeng.svg" alt="poeng" class="poeng" />
+      <img src="assets/life.svg" alt="liv" class="liv" />
     </article>
   </body>
 </html>

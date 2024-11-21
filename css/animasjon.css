@@ -1,18 +1,3 @@
-/*assets siden*/
-img {
-  max-width: 100%;
-}
-.grid_1-1-1 {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-}
-.grid_1-1 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-}
-.poeng {
-  background-color: blue;
-}
 /*spill -siden*/
 #screen {
   width: 100%;
@@ -82,7 +67,7 @@ img {
 }
 
 #potato1_container {
-  width: 20%;
+  width: 15%;
   aspect-ratio: 16/9;
   position: absolute;
   top: -25%;
@@ -95,7 +80,7 @@ img {
   background-size: cover;
 }
 #potato2_container {
-  width: 20%;
+  width: 15%;
   aspect-ratio: 16/9;
   position: absolute;
   top: -25%;
@@ -108,7 +93,7 @@ img {
   background-size: cover;
 }
 #potato3_container {
-  width: 20%;
+  width: 15%;
   aspect-ratio: 16/9;
   position: absolute;
   top: -25%;
@@ -175,32 +160,74 @@ img {
   color: white;
 }
 
-#start {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  top: 0;
-  left: 0;
-  display: none;
-  background-image: url(../assets/start_background.svg);
-}
 #game_over {
   width: 100%;
   height: 100%;
   position: absolute;
   top: 0;
   left: 0;
-  display: none;
+
   background-image: url(../assets/game_over.svg);
 }
-#level_compete {
+#game_over_knapp {
+  width: 25%;
+  position: absolute;
+  aspect-ratio: 16/9;
+  top: 70%;
+  left: 35%;
+  background-image: url(../assets/play.svg);
+  background-size: cover;
+}
+#level_complete {
   width: 100%;
   height: 100%;
   position: absolute;
   top: 0;
   left: 0;
-  display: none;
   background-image: url(../assets/level_complete.svg);
+  background-size: cover;
+}
+#level_complete_knapp {
+  width: 25%;
+  position: absolute;
+  aspect-ratio: 16/9;
+  top: 70%;
+  left: 35%;
+  background-image: url(../assets/play.svg);
+  background-size: cover;
+}
+#start {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  background-image: url(../assets/start_background.svg);
+  background-size: cover;
+}
+#start_knapp {
+  width: 25%;
+  position: absolute;
+  aspect-ratio: 16/9;
+  top: 70%;
+  left: 35%;
+  background-image: url(../assets/play.svg);
+  background-size: cover;
+}
+
+/* Hover effect (as shown earlier) */
+#start_knapp:hover,
+#level_complete_knapp:hover,
+#game_over_knapp:hover {
+  transform: scale(1.1);
+}
+
+/* Active state */
+#start_knapp:active,
+#level_complete_knapp:active,
+#game_over_knapp:active {
+  transform: scale(0.95);
 }
 .falling {
   animation-name: falling_kf;
@@ -301,7 +328,7 @@ img {
 }
 
 .hide {
-  opacity: 0;
+  display: none;
 }
 .frys {
   animation-play-state: paused;

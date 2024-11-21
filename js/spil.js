@@ -15,21 +15,28 @@ const alien3Element = document.querySelector("#alien3_container");
 
 function sidenVises() {
   console.log("siden vises");
-  startSpil();
+
+  document.querySelector("#level_complete").classList.add("hide");
+  document.querySelector("#game_over").classList.add("hide");
+  document.querySelector("#start").classList.remove("hide");
+  document.querySelector("#start_knapp").addEventListener("mousedown", startSpil);
+  document.querySelector("#time_sprite").classList.remove("tid");
+  document.querySelector("#lyd_hoved").volume = 0.5;
+  document.querySelector("#lyd_hoved").currentTime = 0;
+  document.querySelector("#lyd_hoved").play();
   //skjul de andre skjermene
 }
 
 function startSpil() {
-  console.log("start spil", this);
-  potatoElement.classList.add("falling");
-  potato2Element.classList.add("falling");
-  potato3Element.classList.add("falling");
+  console.log("start spil");
+  document.querySelector("#level_complete").classList.add("hide");
+  document.querySelector("#game_over").classList.add("hide");
+  document.querySelector("#start").classList.add("hide");
+
   potatoElement.addEventListener("mousedown", clickPotato);
   potato2Element.addEventListener("mousedown", clickPotato);
   potato3Element.addEventListener("mousedown", clickPotato);
-  alienElement.classList.add("falling");
-  alien2Element.classList.add("falling");
-  alien3Element.classList.add("falling");
+
   alienElement.addEventListener("mousedown", clickAlien);
   alien2Element.addEventListener("mousedown", clickAlien);
   alien3Element.addEventListener("mousedown", clickAlien);
@@ -57,6 +64,10 @@ function startSpil() {
   alienElement.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
   alien2Element.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
   alien3Element.classList.add("pos" + myRand(6), "falling", "delay" + myRand(4), "speed" + myRand(3));
+
+  document.querySelector("#lyd_hoved").volume = 0.5;
+  document.querySelector("#lyd_hoved").currentTime = 0;
+  document.querySelector("#lyd_hoved").play();
 }
 
 function clickPotato() {
@@ -69,10 +80,21 @@ function clickPotato() {
   //få 1 poeng
   points++;
   document.querySelector("#score_board_sprite").innerHTML = points;
-  if (points >= 5) {
+  if (points >= 10) {
     stopSpillet();
   }
   //avspill lyd
+  if (Math.random() < 0.5) {
+    console.log("spil kling");
+    document.querySelector("#lyd_potato1").volume = 0.5;
+    document.querySelector("#lyd_potato1").currentTime = 0;
+    document.querySelector("#lyd_potato1").play();
+  } else {
+    console.log("spil pling");
+    document.querySelector("#lyd_potato2").volume = 0.5;
+    document.querySelector("#lyd_potato2").currentTime = 0;
+    document.querySelector("#lyd_potato2").play();
+  }
 }
 
 function potatoReset() {
@@ -103,6 +125,17 @@ function clickAlien() {
 
   if (life <= 0) {
     stopSpillet();
+  }
+  if (Math.random() < 0.5) {
+    console.log("spil kling");
+    document.querySelector("#lyd_alien1").volume = 0.5;
+    document.querySelector("#lyd_alien1").currentTime = 0;
+    document.querySelector("#lyd_alien1").play();
+  } else {
+    console.log("spil pling");
+    document.querySelector("#lyd_alien2").volume = 0.5;
+    document.querySelector("#lyd_alien2").currentTime = 0;
+    document.querySelector("#lyd_alien2").play();
   }
 }
 
@@ -152,9 +185,9 @@ function stopSpillet() {
   if (life <= 0) {
     gameOver();
     console.log("du har tapt");
-  } else if (points >= 5) {
-    levelComplete();
+  } else if (points >= 10) {
     console.log("du har vunnet");
+    levelComplete();
   } else {
     gameOver();
     console.log("du har virkelig tapt");
@@ -162,9 +195,16 @@ function stopSpillet() {
 }
 
 function gameOver() {
+  console.log("nå er du i game over");
   //vis game over skjermen
+
+  document.querySelector("#game_over").classList.remove("hide");
+  document.querySelector("#game_over_knapp").addEventListener("mousedown", startSpil);
 }
 
 function levelComplete() {
+  console.log("nå er du i level complete");
+  document.querySelector("#level_complete").classList.remove("hide");
+  document.querySelector("#level_complete_knapp").addEventListener("mousedown", startSpil);
   //vis level complete skjerm
 }

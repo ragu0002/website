@@ -5,21 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Spil</title>
     <link rel="stylesheet" href="css/animasjon.css" />
+    <link rel="stylesheet" href="css/generell.css" />
   </head>
   <body>
     <header>
-      <ul>
+      <div id="logo"></div>
+      <ul class="menu">
         <li><a href="index.html">Forside</a></li>
         <li><a href="spil.html">Spil</a></li>
         <li><a href="assets.html">Assets</a></li>
         <li><a href="grafik.html">Grafik</a></li>
         <li><a href="teknik.html">Teknik</a></li>
       </ul>
+
       <link rel="preconnect" href="https://fonts.googleapis.com" />
       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
       <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet" />
     </header>
-    <h1>Spil</h1>
     <div id="screen">
       <div id="game">
         <div id="game_background"></div>
@@ -34,6 +36,7 @@
           <div id="alien3_container">
             <div id="alien3_sprite"></div>
           </div>
+
           <div id="potato1_container" class="">
             <div id="potato1_sprite" class=""></div>
           </div>
@@ -55,7 +58,7 @@
             <div id="heart2"></div>
             <div id="life_board_sprite"></div>
           </div>
-          <button id="start_knap">Start</button>
+
           <div id="time_board">
             <div id="time_container">
               <div id="time_sprite" class="tid"></div>
@@ -63,9 +66,23 @@
           </div>
         </div>
       </div>
-      <div id="start"></div>
-      <div id="game_over"></div>
-      <div id="level_complete"></div>
+      <div id="start">
+        <div id="start_knapp"></div>
+      </div>
+      <div id="game_over">
+        <div id="game_over_knapp"></div>
+      </div>
+      <div id="level_complete">
+        <div id="level_complete_knapp"></div>
+      </div>
+    </div>
+    <div id="sounds">
+      <!-- TODO: Tilføj audio elementer her -->
+      <audio src="lyde/right_on.mp3" id="lyd_potato1"></audio>
+      <audio src="lyde/yeah.mp3" id="lyd_potato2"></audio>
+      <audio src="lyde/alien1.mp3" id="lyd_alien1"></audio>
+      <audio src="lyde/alien2.mp3" id="lyd_alien2"></audio>
+      <audio src="lyde/martian.mp3" id="lyd_hoved"></audio>
     </div>
     <script src="js/spil.js"></script>
   </body>
