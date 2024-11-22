@@ -11,17 +11,24 @@ img {
 body {
   background-color: #c1692f;
 }
+
+.orbitron {
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
 h1 {
-  font-family: "nico moji";
+  font-family: "Orbitron", sans-serif;
   font-weight: 50;
   font-style: normal;
   font-size: 60px;
-
+  font-weight: 400;
   color: #661683;
   text-align: center;
 }
 h2 {
-  font-family: "nico moji";
+  font-family: "Orbitron", sans-serif;
   font-weight: 500;
   font-style: normal;
   font-size: xx-large;
@@ -29,7 +36,7 @@ h2 {
   color: #661683;
 }
 h3 {
-  font-family: "nico moji";
+  font-family: "Orbitron", sans-serif;
   font-weight: 500;
   font-style: normal;
   font-size: xx-large;
@@ -37,7 +44,7 @@ h3 {
   color: #55126d;
 }
 h4 {
-  font-family: "nico moji";
+  font-family: "Orbitron", sans-serif;
   font-weight: 500;
   font-style: normal;
   font-size: xx-large;
@@ -71,7 +78,7 @@ p {
     grid-template-columns: 1fr 1fr;
   }
   h1 {
-    font-family: "nico moji";
+    font-family: "Orbitron", sans-serif;
     font-weight: 50;
     font-style: normal;
     font-size: 100px;
@@ -104,11 +111,21 @@ p {
 
 .bg_skisse {
   display: block; /* Ensure the image is treated as a block-level element */
-  margin-left: 100px; /* Auto margin for horizontal centering */
+  margin-left: 150px; /* Auto margin for horizontal centering */
   justify-self: center; /* Ensure centering in grid */
   align-self: center; /* Ensure vertical centering in grid */
   max-width: 100%; /* Prevent overflow */
   height: auto;
+  width: 80%;
+}
+.state_skisse {
+  display: block; /* Ensure the image is treated as a block-level element */
+  margin-left: 150px; /* Auto margin for horizontal centering */
+  justify-self: center; /* Ensure centering in grid */
+  align-self: center; /* Ensure vertical centering in grid */
+  max-width: 100%; /* Prevent overflow */
+  height: auto;
+  width: 80%;
 }
 
 header {

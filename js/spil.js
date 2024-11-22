@@ -80,9 +80,7 @@ function clickPotato() {
   //få 1 poeng
   points++;
   document.querySelector("#score_board_sprite").innerHTML = points;
-  if (points >= 10) {
-    stopSpillet();
-  }
+
   //avspill lyd
   if (Math.random() < 0.5) {
     console.log("spil kling");
